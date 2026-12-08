@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="docs/icon.svg" width="88" alt="PathFinder icon" />
+<img src="icon.svg" width="88" alt="PathFinder icon" />
 
 # PathFinder
 
@@ -18,9 +18,9 @@
 </div>
 
 ## Demo
-https://github.com/user-attachments/assets/d13aee0a-0d68-4e9c-b97-a315fe4003d9
-![Home, AI interview, interview score and roadmap](docs/screens-1.jpg)
-![Ask Bunny, ATS resume, verifiable certificate and videos in four languages](docs/screens-2.jpg)
+https://github.com/user-attachments/assets/a729263a-07f2-4745-bbfb-3bfaec4a6f3f
+![Home, AI interview, interview score and roadmap](screens-1.jpg)
+![Ask Bunny, ATS resume, verifiable certificate and videos in four languages](screens-2.jpg)
 
 ## The problem
 
@@ -39,7 +39,7 @@ Most students ask the same two questions: *what should I learn*, and *am I ready
 | **Career proof:** ATS-ready resume, public portfolio, certificates anyone can verify, interview question bank, aptitude sets | |
 | **Works like an app:** installable PWA, offline-friendly, phone-first with a full laptop layout | |
 
-![Mentor dashboard with demo data](docs/mentor-dashboard.jpg)
+![Mentor dashboard with demo data](mentor-dashboard.jpg)
 
 ## How it works
 
